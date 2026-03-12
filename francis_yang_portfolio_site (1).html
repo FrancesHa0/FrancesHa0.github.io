@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francis Yang | Cinema & Music</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+margin:0;
+font-family:Segoe UI,Arial,sans-serif;
+color:white;
+background:
+radial-gradient(circle at 20% 20%,#5b2cff,transparent 40%),
+radial-gradient(circle at 80% 30%,#ff4ecd,transparent 40%),
+radial-gradient(circle at 50% 80%,#ffcc00,transparent 40%),
+#0f0c29;
+background-attachment:fixed;
+}
+
+header{
+text-align:center;
+padding:100px 20px 60px 20px;
+}
+
+h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.tagline{
+font-size:18px;
+opacity:0.85;
+}
+
+nav{
+text-align:center;
+margin-bottom:40px;
+}
+
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:600;
+opacity:0.8;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+h2{
+margin-bottom:30px;
+font-size:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:28px;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(10px);
+border-radius:16px;
+padding:16px;
+transition:0.35s;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.poster{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.rating{
+color:#ffd34d;
+margin:6px 0;
+font-size:15px;
+}
+
+.subtitle{
+color:#bdbdbd;
+font-size:14px;
+margin-bottom:6px;
+}
+
+.play{
+position:absolute;
+top:10px;
+right:10px;
+background:rgba(0,0,0,0.6);
+border-radius:50%;
+padding:8px;
+display:none;
+}
+
+.card:hover .play{
+display:block;
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:0.6;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>杨茗皓 Francis Yang</h1>
+<p class="tagline">Student · Cinema Lover · Music Enthusiast</p>
+</header>
+
+<nav>
+<a href="#films">Films</a>
+<a href="#music">Music</a>
+<a href="#activities">Activities</a>
+<a href="#interests">Interests</a>
+<a href="#future">Future</a>
+</nav>
+
+<section id="films">
+<h2>🎬 Favorite Films</h2>
+<div class="grid">
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/4/4c/Lost_in_Translation_poster.jpg">
+<h3>Lost in Translation</h3>
+<div class="subtitle">Sofia Coppola · 2003</div>
+<div class="rating">★★★★★</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/6/62/Eternal_Sunshine_of_the_Spotless_Mind_Poster.jpg">
+<h3>Eternal Sunshine of the Spotless Mind</h3>
+<div class="subtitle">Michel Gondry · 2004</div>
+<div class="rating">★★★★★</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/7/7b/Goodfellas.jpg">
+<h3>Goodfellas</h3>
+<div class="subtitle">Martin Scorsese · 1990</div>
+<div class="rating">★★★★★</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/4/44/Her2013Poster.jpg">
+<h3>Her</h3>
+<div class="subtitle">Spike Jonze · 2013</div>
+<div class="rating">★★★★☆</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/3/3e/The_Wedding_Banquet_film.jpg">
+<h3>The Wedding Banquet</h3>
+<div class="subtitle">Ang Lee · 1993</div>
+<div class="rating">★★★★★</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/0/0c/The_Irishman_poster.jpg">
+<h3>The Irishman</h3>
+<div class="subtitle">Martin Scorsese · 2019</div>
+<div class="rating">★★★★★</div>
+</div>
+
+</div>
+</section>
+
+<section id="music">
+<h2>🎧 Favorite Albums</h2>
+<div class="grid">
+
+<div class="card">
+<a class="play" href="https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf" target="_blank"><i class="fa-solid fa-play"></i></a>
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/a/a0/Blonde_-_Frank_Ocean.jpeg">
+<h3>Blonde</h3>
+<div class="subtitle">Frank Ocean · 2016</div>
+<div class="rating">★★★★☆</div>
+</div>
+
+<div class="card">
+<a class="play" href="https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F" target="_blank"><i class="fa-solid fa-play"></i></a>
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/a/a3/Kanyewest_collegedropout.jpg">
+<h3>The College Dropout</h3>
+<div class="subtitle">Kanye West · 2004</div>
+<div class="rating">★★★★★</div>
+</div>
+
+<div class="card">
+<a class="play" href="https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF" target="_blank"><i class="fa-solid fa-play"></i></a>
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/2/2a/Tyler_the_Creator_-_Chromakopia.png">
+<h3>CHROMAKOPIA</h3>
+<div class="subtitle">Tyler, the Creator · 2024</div>
+<div class="rating">★★★★☆</div>
+</div>
+
+<div class="card">
+<a class="play" href="https://open.spotify.com/album/6hXy0ZbQbq9o4p2p8YtS8x" target="_blank"><i class="fa-solid fa-play"></i></a>
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/b/bf/Daniel_Caesar_-_Never_Enough.png">
+<h3>Never Enough</h3>
+<div class="subtitle">Daniel Caesar · 2023</div>
+<div class="rating">★★★★☆</div>
+</div>
+
+<div class="card">
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Ding_Shiguang_album_cover.jpg">
+<h3>神经志</h3>
+<div class="subtitle">丁世光 · 2017</div>
+<div class="rating">★★★★</div>
+</div>
+
+<div class="card">
+<a class="play" href="https://open.spotify.com/album/1ATL5GLyefJaxhQzSPVrLX" target="_blank"><i class="fa-solid fa-play"></i></a>
+<img class="poster" src="https://upload.wikimedia.org/wikipedia/en/b/be/Drake_-_Take_Care_cover.jpg">
+<h3>Take Care</h3>
+<div class="subtitle">Drake · 2011</div>
+<div class="rating">★★★★★</div>
+</div>
+
+</div>
+</section>
+
+<section id="activities">
+<h2>🏫 Activities</h2>
+<div class="grid">
+<div class="card"><h3>Film Club Founder</h3><p>Organize film screenings and discussions at school.</p></div>
+<div class="card"><h3>Football Club President</h3><p>Lead team training and competitions.</p></div>
+<div class="card"><h3>Website Creator</h3><p>Designed and developed this personal site.</p></div>
+</div>
+</section>
+
+<section id="interests">
+<h2>🎨 Interests</h2>
+<div class="grid">
+<div class="card"><h3>🎬 Cinema</h3><p>Art-house films, New Hollywood, Asian cinema.</p></div>
+<div class="card"><h3>🎧 Music</h3><p>Hip-hop, R&B and alternative music.</p></div>
+<div class="card"><h3>🎮 Games</h3><p>Counter‑Strike and narrative indie games.</p></div>
+</div>
+</section>
+
+<section id="future">
+<h2>🚀 Future Plans</h2>
+<div class="grid">
+<div class="card"><h3>Study Film</h3><p>Plan to study Film or Media in university.</p></div>
+<div class="card"><h3>Create Films</h3><p>Produce short films and documentaries.</p></div>
+<div class="card"><h3>Build Community</h3><p>Create a creative community around cinema.</p></div>
+</div>
+</section>
+
+<footer>© 2026 Francis Yang</footer>
+
+</body>
+</html>
